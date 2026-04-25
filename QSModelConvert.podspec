@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name         = "QSModelConvert"
-  spec.version      = "1.0.0"
+  spec.version      = "1.0.1"
   spec.summary      = "数据模型转换"
   spec.description  = "数据模型转换工具，模型类需要遵循Codable协议"
   spec.homepage     = "https://github.com/fallpine/QSModelConvert"

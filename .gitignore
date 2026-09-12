@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Xcode user-specific data
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Xcode build products
+build/
+DerivedData/
+*.dSYM/
+*.xcarchive/
+*.ipa
+
+# CocoaPods generated dependencies and workspace
+Pods/
+/QSModelConvert/QSModelConvert.xcworkspace/
+
+# Xcode-generated workspace metadata for the project
+/QSModelConvert/QSModelConvert.xcodeproj/project.xcworkspace/
